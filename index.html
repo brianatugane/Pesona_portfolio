@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Advanced Portfolio</title>
+
+<style>
+:root{
+  --bg:#0f172a;
+  --text:#fff;
+  --card:#1e293b;
+  --accent:#38bdf8;
+  --nav:#111827;
+}
+
+.light{
+  --bg:#f8fafc;
+  --text:#0f172a;
+  --card:#e2e8f0;
+  --nav:#ffffff;
+}
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 40px;
+  background:var(--nav);
+  position:sticky;
+  top:0;
+}
+
+.logo{ color:var(--accent); font-weight:bold; }
+
+.nav-links{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:var(--text);
+  text-decoration:none;
+}
+
+/* SECTIONS */
+section{
+  min-height:100vh;
+  padding:80px 10%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+h1{ font-size:44px; }
+h2{ font-size:34px; color:var(--accent); }
+
+/* HOME */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:60px;
+  flex-wrap:nowrap;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero img{
+  width:320px;
+  height:320px;
+  object-fit:cover;
+  border-radius:50%;
+  border:6px solid var(--accent);
+  box-shadow:0 0 30px rgba(56,189,248,.4);
+}
+
+/* Mobile */
+@media(max-width:900px){
+  .hero{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+
+  .hero img{
+    width:250px;
+    height:250px;
+  }
+}
+.highlight-boxes{
+  display:flex;
+  gap:15px;
+  margin-top:20px;
+  flex-wrap:wrap;
+}
+
+.box{
+  background:var(--card);
+  padding:12px 16px;
+  border-radius:8px;
+  font-size:14px;
+}
+
+/* ABOUT */
+.about-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:12px;
+}
+
+/* PROJECTS */
+.projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+  gap:20px;
+}
+
+.project-card{
+  background:var(--card);
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.project-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.tags{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:8px;
+}
+
+.tag{
+  font-size:12px;
+  padding:4px 8px;
+  background:#38bdf8;
+  color:black;
+  border-radius:5px;
+}
+
+/* CONTACT */
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input,
+textarea{
+  background:var(--card);
+  color:var(--text);
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  font-size:15px;
+}
+
+input:focus,
+textarea:focus{
+  outline:2px solid var(--accent);
+}
+
+button{
+  background:var(--accent);
+  color:#000;
+  font-weight:bold;
+  padding:15px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="navbar">
+  <div class="logo">Briana</div>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <button onclick="document.body.classList.toggle('light')">🌙</button>
+</div>
+
+<!-- HOME -->
+<section id="home">
+  <div class="hero">
+
+    <div class="hero-text">
+      <h1>
+        Hi, I'm
+        <span style="color:#38bdf8;">Briana</span>
+      </h1>
+
+      <h3>Full Stack Developer & Software Engineer</h3>
+
+      <p>
+        I design and build modern websites, dashboards, management
+        systems, and software solutions that help businesses,
+        organizations, and individuals solve real-world problems.
+      </p>
+
+      <div class="highlight-boxes">
+        <div class="box">⚡ Fast Websites</div>
+        <div class="box">🎯 Clean UI/UX</div>
+        <div class="box">🚀 Scalable Apps</div>
+      </div>
+    </div>
+
+    <img src="assets/profile.jpg" alt="Briana">
+
+  </div>
+</section>
+</section>
+<div class="about-grid" style="margin-top:30px;">
+  <div class="card">
+    <h2>15+</h2>
+    <p>Projects Completed</p>
+  </div>
+
+  <div class="card">
+    <h2>3+</h2>
+    <p>Years Learning Development</p>
+  </div>
+
+  <div class="card">
+    <h2>100%</h2>
+    <p>Commitment To Quality</p>
+  </div>
+
+  <div class="card">
+    <h2>24/7</h2>
+    <p>Continuous Learning</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+ <p>
+Hello! My name is Briana, a dedicated software developer based in
+Kigali, Rwanda. I am passionate about technology and continuously
+learning new tools that help me create better digital experiences.
+
+My journey in software development started with curiosity about how
+websites work and has grown into a strong passion for designing,
+developing, and deploying complete applications. I enjoy working on
+projects that challenge me to think creatively and solve meaningful
+problems.
+
+My focus areas include web development, software engineering,
+dashboard systems, user experience design, and scalable application
+architecture. I believe that great software should not only look good
+but also provide real value to the people who use it.
+
+Outside coding, I enjoy researching emerging technologies,
+participating in technology communities, improving my design skills,
+and exploring innovative ideas that can positively impact society.
+</p>
+ 
+
+  <div class="about-grid">
+
+    <div class="card">
+      <h3>💻 Skills</h3>
+      <p>HTML, CSS, JavaScript, Vue, Node.js, Python basics</p>
+    </div>
+
+    <div class="card">
+      <h3>🚀 Experience</h3>
+      <p>Frontend & backend development, API integration, UI design systems</p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Goal</h3>
+      <p>To become a top software engineer building impactful global systems</p>
+    </div>
+
+    <div class="card">
+      <h3>📍 Location</h3>
+      <p>Kigali, Rwanda — Open to freelance & remote work</p>
+    </div>
+    <div class="card">
+  <h3>🎓 Education</h3>
+  <p>
+  Continuously developing technical skills through academic studies,
+  online courses, practical projects, and self-driven learning.
+  </p>
+</div>
+
+<div class="card">
+  <h3>🌍 Interests</h3>
+  <p>
+  Web Development, Software Engineering, Artificial Intelligence,
+  Cybersecurity, Cloud Computing, UI/UX Design, and Emerging
+  Technologies.
+  </p>
+</div>
+
+<div class="card">
+  <h3>🏆 Strengths</h3>
+  <p>
+  Problem Solving, Team Collaboration, Leadership, Adaptability,
+  Communication, Critical Thinking, and Continuous Improvement.
+  </p>
+</div>
+
+<div class="card">
+  <h3>📈 Future Vision</h3>
+  <p>
+  To contribute to innovative technology solutions that improve lives
+  globally while growing into a world-class software engineer.
+  </p>
+</div>
+
+  </div>
+</section>
+<section id="services">
+
+<h2>Services</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>🌐 Web Development</h3>
+<p>
+Building responsive and modern websites using current technologies.
+</p>
+</div>
+
+<div class="card">
+<h3>📊 Dashboard Systems</h3>
+<p>
+Creating interactive dashboards for schools, businesses, and
+organizations.
+</p>
+</div>
+
+<div class="card">
+<h3>⚙ Software Solutions</h3>
+<p>
+Developing scalable software systems that solve real-world challenges.
+</p>
+</div>
+
+<div class="card">
+<h3>🎨 UI/UX Design</h3>
+<p>
+Designing clean, attractive, and user-friendly interfaces.
+</p>
+</div>
+
+</div>
+
+</section>
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects">
+
+    <div class="project-card">
+      <img src="assets/project1.jpg">
+      <div class="card">
+        <h3>Visit Rwanda Website</h3>
+        <p>Visit Rwanda Project for tourist guidence.</p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/project2.jpg">
+      <div class="card">
+        <h3>School Dashboard</h3>
+        <p>Scholarship tracking system for students and admins.</p>
+        <div class="tags">
+          <span class="tag">Vue</span>
+          <span class="tag">API</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/project3.jpg">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive portfolio system with animations.</p>
+        <div class="tags">
+          <span class="tag">JS</span>
+          <span class="tag">Tools</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+
+<h2>Let's Build Something Amazing Together</h2>
+
+<p style="max-width:700px;">
+Whether you need a modern website, a powerful dashboard,
+a custom software solution, or simply want to discuss an idea,
+I would love to hear from you.
+
+I'm always open to collaborating on exciting projects,
+freelance opportunities, internships, and innovative ventures.
+Feel free to reach out through the contact form below.
+</p>
+
+<div class="about-grid">
+
+<div class="card">
+<h3>📧 Email</h3>
+<p>briana@example.com</p>
+</div>
+
+<div class="card">
+<h3>📍 Location</h3>
+<p>Kigali, Rwanda</p>
+</div>
+
+<div class="card">
+<h3>💼 Availability</h3>
+<p>Open for freelance, internships, and collaborations.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Response Time</h3>
+<p>Usually within 24 hours.</p>
+</div>
+
+</div>
+
+<form style="
+max-width:700px;
+margin-top:30px;
+width:100%;
+">
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Subject">
+
+<textarea
+rows="7"
+placeholder="Tell me about your project..."
+></textarea>
+
+<button type="submit">
+Send Message 🚀
+</button>
+
+</form>
+
+</section>
